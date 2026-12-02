@@ -1,4 +1,13 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:Hype score: 7/10 - Major US boxing pay-per-view featuring a star like David Benavidez\n\nBroadcast: DAZN PPV\, DAZN PPV UK\n\nMore info: https://www.google.com/search?q=Benavidez+vs.+Cieslak+boxing\n\nAccurate as of Dec 02\, 12:33 AM UTC
+DURATION:PT3H
+LOCATION:Glendale\, Arizona
+DTSTART:20261205T210000Z
+SUMMARY:Benavidez vs. Cieslak (Hype: 7/10)
+UID:4e0cd935-c85c-4897-8daf-2e6926f70e96@4e0c.org
+URL:https://www.google.com/search?q=Benavidez+vs.+Cieslak+boxing
+END:VEVENT
 END:VCALENDAR
