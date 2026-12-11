@@ -2,30 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Hype score: 5/10 - elite boxing world title fight\, but niche for casuals\n\nBroadcast: DAZN\, DAZN Global\n\nMore info: https://www.google.com/search?q=Bivol+vs.+Smith+boxing\n\nAccurate as of Dec 08\, 05:17 PM UTC
-DURATION:PT3H
-LOCATION:Ekaterinburg\, Russia
-DTSTART:20261212T120000Z
-SUMMARY:Bivol vs. Smith (Hype: 5/10)
-UID:5ec56b4a-9beb-40f5-8bb2-a35217fa82ea@5ec5.org
-URL:https://www.google.com/search?q=Bivol+vs.+Smith+boxing
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Hype score: 5/10 - Major world title fight with elite boxing status\, but mainstream Western pop-culture hype remains niche outside hardcore boxing fans\n\nBroadcast: DAZN\, DAZN Global\n\nMore info: https://www.google.com/search?q=Tszyu+vs.+Lara+boxing\n\nAccurate as of Dec 08\, 05:17 PM UTC
-DURATION:PT3H
-LOCATION:Gold Coast\, Queensland
-DTSTART:20261213T000000Z
-SUMMARY:Tszyu vs. Lara (Hype: 5/10)
-UID:bbbcfb6a-0776-4404-8512-6d623dcd9056@bbbc.org
-URL:https://www.google.com/search?q=Tszyu+vs.+Lara+boxing
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Hype score: 9/10 - massive global Netflix blockbuster\n\nBroadcast: Netflix\, Netflix UK\n\nMore info: https://www.google.com/search?q=Fury+vs.+Joshua:+Finally+boxing\n\nAccurate as of Dec 08\, 05:17 PM UTC
+DESCRIPTION:Hype score: 9/10 - massive global pop-culture crossover heavyweight blockbuster\n\nBroadcast: Netflix\, Netflix UK\n\nMore info: https://www.google.com/search?q=Fury+vs.+Joshua:+Finally+boxing\n\nAccurate as of Dec 11\, 10:31 PM UTC
 DURATION:PT3H
 LOCATION:Cardiff\, Wales
 DTSTART:20261211T173000Z
 SUMMARY:Fury vs. Joshua: Finally (Hype: 9/10)
-UID:fba7e2a9-fb07-4721-bc6a-41b79dfac86d@fba7.org
+UID:8f2ead37-102b-4550-b56a-77479f73b315@8f2e.org
 URL:https://www.google.com/search?q=Fury+vs.+Joshua:+Finally+boxing
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Hype score: 5/10 - Major boxing title fight with notable names but niche mainstream Western pop-culture reach\n\nBroadcast: DAZN\, DAZN Global\n\nMore info: https://www.google.com/search?q=Tszyu+vs.+Lara+boxing\n\nAccurate as of Dec 11\, 10:31 PM UTC
+DURATION:PT3H
+LOCATION:Gold Coast\, Queensland
+DTSTART:20261213T000000Z
+SUMMARY:Tszyu vs. Lara (Hype: 5/10)
+UID:4f946eb4-8c78-43ae-ac71-70124c1949c6@4f94.org
+URL:https://www.google.com/search?q=Tszyu+vs.+Lara+boxing
 END:VEVENT
 END:VCALENDAR
