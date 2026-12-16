@@ -2,21 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Hype score: 9/10 - massive global pop-culture crossover heavyweight blockbuster\n\nBroadcast: Netflix\, Netflix UK\n\nMore info: https://www.google.com/search?q=Fury+vs.+Joshua:+Finally+boxing\n\nAccurate as of Dec 11\, 10:31 PM UTC
+DESCRIPTION:Hype score: 5/10 - Recognized heavyweights\, niche mainstream crossover\n\nBroadcast: DAZN\, DAZN Global\n\nMore info: https://www.google.com/search?q=Miller+vs.+Yoka:+The+Showdown+II+boxing\n\nAccurate as of Dec 16\, 01:39 AM UTC
 DURATION:PT3H
-LOCATION:Cardiff\, Wales
-DTSTART:20261211T173000Z
-SUMMARY:Fury vs. Joshua: Finally (Hype: 9/10)
-UID:8f2ead37-102b-4550-b56a-77479f73b315@8f2e.org
-URL:https://www.google.com/search?q=Fury+vs.+Joshua:+Finally+boxing
+LOCATION:Accra\, Ghana
+DTSTART:20261220T190000Z
+SUMMARY:Miller vs. Yoka: The Showdown II (Hype: 5/10)
+UID:cca09045-f451-4578-9d5a-57f43957b524@cca0.org
+URL:https://www.google.com/search?q=Miller+vs.+Yoka:+The+Showdown+II+boxing
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Hype score: 5/10 - Major boxing title fight with notable names but niche mainstream Western pop-culture reach\n\nBroadcast: DAZN\, DAZN Global\n\nMore info: https://www.google.com/search?q=Tszyu+vs.+Lara+boxing\n\nAccurate as of Dec 11\, 10:31 PM UTC
+DESCRIPTION:Hype score: 7/10 - Major US boxing title unification fight featuring a well-known name (Devin Haney) drawing strong sports media coverage.\n\nBroadcast: DAZN PPV\, DAZN PPV UK\n\nMore info: https://www.google.com/search?q=Haney+vs.+Paro:+Collision+Course+boxing\n\nAccurate as of Dec 16\, 01:39 AM UTC
 DURATION:PT3H
-LOCATION:Gold Coast\, Queensland
-DTSTART:20261213T000000Z
-SUMMARY:Tszyu vs. Lara (Hype: 5/10)
-UID:4f946eb4-8c78-43ae-ac71-70124c1949c6@4f94.org
-URL:https://www.google.com/search?q=Tszyu+vs.+Lara+boxing
+LOCATION:San Francisco\, California
+DTSTART:20261219T220000Z
+SUMMARY:Haney vs. Paro: Collision Course (Hype: 7/10)
+UID:fcc56d3c-9cbd-4244-b51c-9a0ff159c67c@fcc5.org
+URL:https://www.google.com/search?q=Haney+vs.+Paro:+Collision+Course+boxing
 END:VEVENT
 END:VCALENDAR
